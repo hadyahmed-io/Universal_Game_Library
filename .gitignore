@@ -1,0 +1,32 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+src-tauri/target/
+
+# Compiled Binaries & Debug Symbols
+Universal Game Library.exe
+*.exe
+*.pdb
+*.exp
+*.lib
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment & Local Secrets
+.env
+.env.*
+!.env.example
+
+# Local Databases & Exported Localization Archives
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.uglloc
+
+# OS Artifacts
+.DS_Store
+Thumbs.db

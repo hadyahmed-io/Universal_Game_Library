@@ -1,0 +1,577 @@
+{
+  "generatedAt": "2026-01-01T00:00:00.000Z",
+  "platforms": {
+    "steam": [
+      {
+        "source": {
+          "sourceId": "steam_239140",
+          "platformId": "steam",
+          "platformName": "Steam",
+          "accountId": "76561198000000000",
+          "accountDisplayName": "Steam Demo Account",
+          "platformGameId": "239140",
+          "title": "Dying Light",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Steam Demo Fixture (AppID 239140)",
+          "installationStatus": "installed",
+          "installPath": "C:\\Games\\Steam\\steamapps\\common\\Dying Light",
+          "executablePath": "C:\\Games\\Steam\\steamapps\\common\\Dying Light\\DyingLightGame.exe",
+          "storePageUrl": "https://store.steampowered.com/app/239140",
+          "launchUri": "steam://rungameid/239140",
+          "launchMethod": "uri",
+          "playtimeMinutes": 420,
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Techland",
+          "publisher": "Techland",
+          "coverImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900.jpg",
+          "backgroundImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239140/library_hero.jpg",
+          "supportedOs": ["Windows"],
+          "genres": ["Action", "Survival"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "steam_1057090",
+          "platformId": "steam",
+          "platformName": "Steam",
+          "accountId": "76561198000000000",
+          "accountDisplayName": "Steam Demo Account",
+          "platformGameId": "1057090",
+          "title": "Ori and the Will of the Wisps",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Steam Demo Fixture (AppID 1057090)",
+          "installationStatus": "installed",
+          "installPath": "C:\\Games\\Steam\\steamapps\\common\\Ori and the Will of the Wisps",
+          "executablePath": "C:\\Games\\Steam\\steamapps\\common\\Ori and the Will of the Wisps\\oriwotw.exe",
+          "storePageUrl": "https://store.steampowered.com/app/1057090",
+          "launchUri": "steam://rungameid/1057090",
+          "launchMethod": "uri",
+          "playtimeMinutes": 180,
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Moon Studios",
+          "publisher": "Xbox Game Studios",
+          "coverImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/library_600x900.jpg",
+          "backgroundImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/library_hero.jpg",
+          "supportedOs": ["Windows"],
+          "genres": ["Action", "Metroidvania"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "steam_894020",
+          "platformId": "steam",
+          "platformName": "Steam",
+          "accountId": "76561198000000000",
+          "accountDisplayName": "Steam Demo Account",
+          "platformGameId": "894020",
+          "title": "Death's Door",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Steam Demo Fixture (AppID 894020)",
+          "installationStatus": "installed",
+          "installPath": "C:\\Games\\Steam\\steamapps\\common\\Death's Door",
+          "executablePath": "C:\\Games\\Steam\\steamapps\\common\\Death's Door\\DeathsDoor.exe",
+          "storePageUrl": "https://store.steampowered.com/app/894020",
+          "launchUri": "steam://rungameid/894020",
+          "launchMethod": "uri",
+          "playtimeMinutes": 95,
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Acid Nerve",
+          "publisher": "Devolver Digital",
+          "coverImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/library_600x900.jpg",
+          "backgroundImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/894020/library_hero.jpg",
+          "supportedOs": ["Windows"],
+          "genres": ["Action", "Adventure"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "steam_367520",
+          "platformId": "steam",
+          "platformName": "Steam",
+          "accountId": "76561198000000000",
+          "accountDisplayName": "Steam Demo Account",
+          "platformGameId": "367520",
+          "title": "Hollow Knight",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Steam Demo Fixture (AppID 367520)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.steampowered.com/app/367520",
+          "launchUri": "steam://rungameid/367520",
+          "launchMethod": "uri",
+          "playtimeMinutes": 310,
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Team Cherry",
+          "publisher": "Team Cherry",
+          "coverImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg",
+          "backgroundImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_hero.jpg",
+          "supportedOs": ["Windows"],
+          "genres": ["Action", "Metroidvania"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "steam_1203220",
+          "platformId": "steam",
+          "platformName": "Steam",
+          "accountId": "76561198000000000",
+          "accountDisplayName": "Steam Demo Account",
+          "platformGameId": "1203220",
+          "title": "NARAKA: BLADEPOINT",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Steam Demo Fixture (AppID 1203220)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.steampowered.com/app/1203220",
+          "launchUri": "steam://rungameid/1203220",
+          "launchMethod": "uri",
+          "playtimeMinutes": 240,
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "24 Entertainment",
+          "publisher": "NetEase Games Montreal",
+          "coverImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/library_600x900.jpg",
+          "backgroundImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203220/library_hero.jpg",
+          "supportedOs": ["Windows"],
+          "genres": ["Action", "Battle Royale"]
+        }
+      }
+    ],
+    "epic": [
+      {
+        "source": {
+          "sourceId": "epic_95a8c84d4b12484cbee3c4307a230c72",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "95a8c84d4b12484cbee3c4307a230c72",
+          "title": "NARAKA: BLADEPOINT",
+          "ownershipStatus": "free_claimed",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/NarakaDemo?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "24 Entertainment",
+          "publisher": "NetEase Games",
+          "supportedOs": ["Windows"],
+          "genres": ["Action"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "epic_a43e7276399947b8b7b38b29f4f75a7d",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "a43e7276399947b8b7b38b29f4f75a7d",
+          "title": "The Evil Within",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "installed",
+          "installPath": "D:\\TheEvilWithin",
+          "executablePath": "D:\\TheEvilWithin\\EvilWithin.exe",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/EvilWithinDemo?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Tango Gameworks",
+          "publisher": "Bethesda Softworks",
+          "supportedOs": ["Windows"],
+          "genres": ["Horror", "Action"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "epic_dai_goty_demo",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "dai_goty_demo",
+          "title": "Dragon Age: Inquisition – Game of the Year Edition",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/DAIGOTYDemo?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "edition"
+        },
+        "metadata": {
+          "developer": "BioWare",
+          "publisher": "Electronic Arts",
+          "supportedOs": ["Windows"],
+          "genres": ["RPG"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "epic_home_unique_horror",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "home_unique_horror",
+          "title": "Home - A Unique Horror Adventure",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/HomeHorror?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "BancyCo",
+          "publisher": "BancyCo",
+          "supportedOs": ["Windows"],
+          "genres": ["Indie", "Adventure"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "epic_sker_ritual",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "sker_ritual",
+          "title": "Sker Ritual",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/SkerRitual?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Skybound Game Studios, Inc.",
+          "publisher": "Skybound Games",
+          "supportedOs": ["Windows"],
+          "genres": ["Action", "Horror"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "epic_ad_infinitum",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "ad_infinitum",
+          "title": "Ad Infinitum",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/AdInfinitum?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Hekate",
+          "publisher": "Nacon",
+          "supportedOs": ["Windows"],
+          "genres": ["Horror"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "epic_trash_goblin",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "trash_goblin",
+          "title": "Trash Goblin",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/TrashGoblin?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Spilt Milk Studios",
+          "publisher": "Spilt Milk Studios",
+          "supportedOs": ["Windows"],
+          "genres": ["Simulation", "Indie"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "epic_vtm_swansong",
+          "platformId": "epic",
+          "platformName": "Epic Games Store",
+          "accountId": "00000000000000000000000000000001",
+          "accountDisplayName": "Epic Demo Account",
+          "platformGameId": "vtm_swansong",
+          "title": "Vampire: The Masquerade - Swansong",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Epic Games Catalog Cache (catcache.bin)",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.epicgames.com",
+          "launchUri": "com.epicgames.launcher://apps/VTMSwansong?action=launch&silent=true",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Epic Games Launcher Authenticated Catalog",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Big Bad Wolf",
+          "publisher": "Nacon",
+          "supportedOs": ["Windows"],
+          "genres": ["RPG", "Narrative"]
+        }
+      }
+    ],
+    "gog": [
+      {
+        "source": {
+          "sourceId": "gog_1207664643",
+          "platformId": "gog",
+          "platformName": "GOG.com & GOG Galaxy",
+          "accountId": "10000000000000001",
+          "accountDisplayName": "GOG Demo Account",
+          "platformGameId": "1207664643",
+          "title": "The Witcher 3: Wild Hunt",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "GOG Demo Fixture",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://www.gog.com",
+          "launchUri": "goggalaxy://openGameView/gog_1207664643",
+          "launchMethod": "uri",
+          "playtimeMinutes": 150,
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "CD PROJEKT RED",
+          "genres": ["RPG", "Adventure"],
+          "supportedOs": ["Windows"],
+          "cloudAvailability": [
+            {
+              "serviceId": "amazon_luna",
+              "serviceName": "Amazon Luna",
+              "status": "account_entitled",
+              "compatibleStorefronts": ["gog"],
+              "launchUrl": "https://luna.amazon.com",
+              "notes": "Demo Amazon Luna cloud entitlement"
+            }
+          ]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "gog_2093619782",
+          "platformId": "gog",
+          "platformName": "GOG.com & GOG Galaxy",
+          "accountId": "10000000000000001",
+          "accountDisplayName": "GOG Demo Account",
+          "platformGameId": "2093619782",
+          "title": "Cyberpunk 2077",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "GOG Demo Fixture",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://www.gog.com",
+          "launchUri": "goggalaxy://openGameView/gog_2093619782",
+          "launchMethod": "uri",
+          "playtimeMinutes": 80,
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "CD PROJEKT RED",
+          "genres": ["RPG", "Action"],
+          "supportedOs": ["Windows"],
+          "cloudAvailability": [
+            {
+              "serviceId": "amazon_luna",
+              "serviceName": "Amazon Luna",
+              "status": "account_entitled",
+              "compatibleStorefronts": ["gog"],
+              "launchUrl": "https://luna.amazon.com",
+              "notes": "Demo Amazon Luna cloud entitlement"
+            }
+          ]
+        }
+      }
+    ],
+    "amazon": [
+      {
+        "source": {
+          "sourceId": "amazon_demo_bg1",
+          "platformId": "amazon",
+          "platformName": "Amazon Games & Prime Gaming",
+          "accountId": "amazon_demo_account",
+          "accountDisplayName": "Amazon Demo Account",
+          "platformGameId": "amzn1.adg.product.demo_bg1",
+          "title": "Baldur's Gate: Enhanced Edition",
+          "ownershipStatus": "free_claimed",
+          "ownershipEvidence": "Amazon Games Demo Fixture",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://gaming.amazon.com",
+          "launchUri": "amazon-games://play/demo_bg1",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game",
+          "originalRedeemedFrom": "prime_gaming"
+        },
+        "metadata": {
+          "developer": "Beamdog",
+          "publisher": "Beamdog",
+          "genres": ["RPG"],
+          "supportedOs": ["Windows"]
+        }
+      }
+    ],
+    "ubisoft": [
+      {
+        "source": {
+          "sourceId": "ubisoft_0d2ae42d-4c27-4cb7-af6c-2099062302bb",
+          "platformId": "ubisoft",
+          "platformName": "Ubisoft Connect",
+          "accountId": "00000000-0000-0000-0000-000000000001",
+          "accountDisplayName": "Ubisoft Demo Account",
+          "platformGameId": "0d2ae42d-4c27-4cb7-af6c-2099062302bb",
+          "title": "Tom Clancy's Rainbow Six Siege",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "Ubisoft Demo Fixture",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.ubisoft.com",
+          "launchUri": "uplay://launch/0d2ae42d-4c27-4cb7-af6c-2099062302bb/0",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "Ubisoft Montreal",
+          "publisher": "Ubisoft",
+          "genres": ["Action", "Tactical Shooter"],
+          "supportedOs": ["Windows"]
+        }
+      },
+      {
+        "source": {
+          "sourceId": "ubisoft_5c22ec5f-d475-4ec1-8c60-0c28ce9affed",
+          "platformId": "ubisoft",
+          "platformName": "Ubisoft Connect",
+          "accountId": "00000000-0000-0000-0000-000000000001",
+          "accountDisplayName": "Ubisoft Demo Account",
+          "platformGameId": "5c22ec5f-d475-4ec1-8c60-0c28ce9affed",
+          "title": "Tom Clancy's Rainbow Six Siege - Test Server",
+          "ownershipStatus": "demo",
+          "ownershipEvidence": "Ubisoft Demo Fixture",
+          "installationStatus": "not_installed",
+          "storePageUrl": "https://store.ubisoft.com",
+          "launchUri": "uplay://launch/5c22ec5f-d475-4ec1-8c60-0c28ce9affed/0",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_account",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "demo"
+        },
+        "metadata": {
+          "developer": "Ubisoft Montreal",
+          "publisher": "Ubisoft",
+          "genres": ["Action", "Tactical Shooter"],
+          "supportedOs": ["Windows"]
+        }
+      }
+    ],
+    "ea": [
+      {
+        "source": {
+          "sourceId": "ea_dragon_age_inquisition",
+          "platformId": "ea",
+          "platformName": "EA app",
+          "accountId": "ea_demo_account",
+          "accountDisplayName": "EA Demo Account",
+          "platformGameId": "Origin.SFT.50.0000073",
+          "title": "Dragon Age: Inquisition",
+          "ownershipStatus": "owned",
+          "ownershipEvidence": "EA Desktop Demo Fixture",
+          "installationStatus": "installed",
+          "installPath": "C:\\Games\\EA\\Dragon Age Inquisition",
+          "storePageUrl": "https://www.ea.com/games/dragon-age/dragon-age-inquisition",
+          "launchUri": "origin2://game/launch?offerIds=Origin.SFT.50.0000073",
+          "launchMethod": "uri",
+          "lastSyncedAt": "2026-01-01T00:00:00.000Z",
+          "confidence": "verified_local_cache",
+          "provenance": "Demo Library Fixture",
+          "releaseType": "base_game"
+        },
+        "metadata": {
+          "developer": "BioWare",
+          "publisher": "Electronic Arts",
+          "releaseDate": "2014-11-18",
+          "description": "Become the savior of Thedas in Dragon Age: Inquisition.",
+          "genres": ["RPG", "Action", "Adventure"],
+          "supportedOs": ["Windows"]
+        }
+      }
+    ]
+  }
+}

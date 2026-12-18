@@ -1,0 +1,35 @@
+[package]
+name = "universal-game-library"
+version = "1.0.0"
+description = "Universal Game Library — A Unified Library for All Your Gaming Accounts"
+authors = ["Universal Game Library Architecture Team"]
+edition = "2021"
+
+[lib]
+name = "universal_game_library_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+base64 = "0.22"
+ureq = { version = "2.10", features = ["json"] }
+open = "5"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62.2", features = [
+    "Gaming_Input",
+    "Win32_Foundation",
+    "Win32_System_WinRT",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_System_Threading",
+] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
